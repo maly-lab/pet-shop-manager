@@ -1,0 +1,13 @@
+{
+  "name": "pet-shop-manager",
+  "version": "1.0.0",
+  "description": "Pet Shop Manager - CRUD practice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0"
+  }
+}

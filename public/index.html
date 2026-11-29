@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<!-- index.html: the Pet Shop Manager page (form + table). Author: Your Name -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet Shop Manager</title>
+  <!-- Link to our CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Paws &amp; Claws – Pet Shop Manager</h1>
+
+  <!-- Form to add or edit a pet -->
+  <form id="pet-form">
+    <label for="name">Name</label>
+    <input type="text" id="name" required>
+
+    <label for="species">Species</label>
+    <select id="species" required>
+      <option value="">-- choose --</option>
+      <option>Dog</option>
+      <option>Cat</option>
+      <option>Rabbit</option>
+      <option>Bird</option>
+      <option>Fish</option>
+    </select>
+
+    <label for="age">Age (years)</label>
+    <input type="number" id="age" min="0" required>
+
+    <label for="price">Price (£)</label>
+    <input type="number" id="price" min="0.01" step="0.01" required>
+
+    <label><input type="checkbox" id="available" checked> Available</label>
+
+    <button type="submit" id="save-button">Add pet</button>
+    <button type="button" id="cancel-button" hidden>Cancel</button>
+  </form>
+
+  <!-- Messages (success or error) appear here -->
+  <p id="message"></p>
+
+  <!-- Table of pets: script.js fills the body -->
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th><th>Species</th><th>Age</th><th>Price</th><th>Available</th><th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="pet-table-body"></tbody>
+  </table>
+
+  <!-- Load our JavaScript last, after the HTML exists -->
+  <script src="script.js"></script>
+</body>
+</html>
